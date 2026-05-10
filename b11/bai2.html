@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Form đặt tour cơ bản</title>
+</head>
+<body>
+    <h1>Form đặt tour cơ bản</h1>
+
+    <form onsubmit="return kiemTraForm()">
+        <label>Họ tên:</label><br>
+        <input type="text" id="hoTen"><br><br>
+
+        <label>Số điện thoại:</label><br>
+        <input type="text" id="soDienThoai"><br><br>
+
+        <label>Số người:</label><br>
+        <input type="number" id="soNguoi"><br><br>
+
+        <input type="submit" value="Đặt tour">
+    </form>
+
+    <script>
+        function kiemTraForm() {
+            let hoTen = document.getElementById("hoTen").value;
+            let soDienThoai = document.getElementById("soDienThoai").value;
+            let soNguoi = document.getElementById("soNguoi").value;
+
+            if (hoTen == "") {
+                alert("Vui lòng nhập họ tên");
+                return false;
+            }
+
+            if (soDienThoai == "") {
+                alert("Vui lòng nhập số điện thoại");
+                return false;
+            }
+
+            if (soNguoi == "" || soNguoi <= 0) {
+                alert("Số người phải lớn hơn 0");
+                return false;
+            }
+
+            alert("Đặt tour thành công");
+            return true;
+        }
+    </script>
+</body>
+</html>

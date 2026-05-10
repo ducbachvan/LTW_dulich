@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Form đặt tour hoàn chỉnh</title>
+</head>
+<body>
+    <h1>Form đặt tour hoàn chỉnh</h1>
+
+    <form onsubmit="return kiemTraDatTour()">
+        <label>Họ tên khách hàng:</label><br>
+        <input type="text" id="hoTen"><br><br>
+
+        <label>Số điện thoại:</label><br>
+        <input type="text" id="soDienThoai"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label>Chọn điểm đến:</label><br>
+        <select id="diemDen">
+            <option value="">-- Chọn điểm đến --</option>
+            <option value="dalat">Đà Lạt</option>
+            <option value="phuquoc">Phú Quốc</option>
+            <option value="danang">Đà Nẵng</option>
+            <option value="hanoi">Hà Nội</option>
+        </select><br><br>
+
+        <label>Ngày khởi hành:</label><br>
+        <input type="date" id="ngayKhoiHanh"><br><br>
+
+        <label>Số người:</label><br>
+        <input type="number" id="soNguoi"><br><br>
+
+        <label>Ghi chú:</label><br>
+        <textarea id="ghiChu" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Đặt tour">
+    </form>
+
+    <script>
+        function kiemTraDatTour() {
+            let hoTen = document.getElementById("hoTen").value;
+            let soDienThoai = document.getElementById("soDienThoai").value;
+            let email = document.getElementById("email").value;
+            let diemDen = document.getElementById("diemDen").value;
+            let ngayKhoiHanh = document.getElementById("ngayKhoiHanh").value;
+            let soNguoi = document.getElementById("soNguoi").value;
+
+            if (hoTen == "") {
+                alert("Vui lòng nhập họ tên khách hàng");
+                return false;
+            }
+
+            if (soDienThoai == "") {
+                alert("Vui lòng nhập số điện thoại");
+                return false;
+            }
+
+            if (email == "") {
+                alert("Vui lòng nhập email");
+                return false;
+            }
+
+            if (diemDen == "") {
+                alert("Vui lòng chọn điểm đến");
+                return false;
+            }
+
+            if (ngayKhoiHanh == "") {
+                alert("Vui lòng chọn ngày khởi hành");
+                return false;
+            }
+
+            if (soNguoi == "" || soNguoi <= 0) {
+                alert("Số người phải lớn hơn 0");
+                return false;
+            }
+
+            alert("Thông tin đặt tour đã hợp lệ");
+            return true;
+        }
+    </script>
+</body>
+</html>

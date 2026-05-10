@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bố cục website bằng position</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 700px;
+            height: 340px;
+            margin: 30px auto;
+            position: relative;
+            border: 2px solid black;
+        }
+
+        .header {
+            width: 700px;
+            height: 80px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 80px;
+            font-size: 24px;
+            font-weight: bold;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .main {
+            width: 320px;
+            height: 260px;
+            background-color: #dddddd;
+            text-align: center;
+            line-height: 260px;
+            font-size: 24px;
+            position: absolute;
+            top: 80px;
+            left: 0;
+            border-top: 2px solid black;
+            border-right: 2px solid black;
+            box-sizing: border-box;
+        }
+
+        .footer-box {
+            width: 120px;
+            height: 260px;
+            background-color: #eeeeee;
+            text-align: center;
+            line-height: 260px;
+            font-size: 24px;
+            position: absolute;
+            top: 80px;
+            left: 320px;
+            border-top: 2px solid black;
+            border-right: 2px solid black;
+            box-sizing: border-box;
+        }
+
+        .sidebar {
+            width: 260px;
+            height: 260px;
+            background-color: yellow;
+            text-align: center;
+            line-height: 260px;
+            font-size: 24px;
+            position: absolute;
+            top: 80px;
+            left: 440px;
+            border-top: 2px solid black;
+            box-sizing: border-box;
+        }
+
+        .new-label {
+            position: absolute;
+            top: 90px;
+            right: 10px;
+            background-color: blue;
+            color: white;
+            padding: 6px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">header</div>
+        <div class="main">main</div>
+        <div class="footer-box">footer</div>
+        <div class="sidebar">sidebar</div>
+        <div class="new-label">NEW</div>
+    </div>
+</body>
+</html>

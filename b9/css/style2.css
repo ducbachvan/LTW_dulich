@@ -1,0 +1,73 @@
+body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+.header {
+    background-color: #003049;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.menu {
+    background-color: #8ecae6;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.left {
+    width: 65%;
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    padding: 15px;
+}
+
+.right {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    padding: 15px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+}
+
+.left img {
+    width: 100%;
+}
+
+.price {
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.button {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: red;
+}
